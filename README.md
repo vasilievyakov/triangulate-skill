@@ -7,11 +7,8 @@
 ## Установка
 
 ```bash
-# Распаковать в папку скиллов
-unzip triangulate.skill -d ~/.claude/skills/
-
-# Или скопировать папку напрямую
-cp -r triangulate ~/.claude/skills/
+# Клонировать репозиторий в папку скиллов
+git clone https://github.com/vasilievyakov/triangulate-skill.git ~/.claude/skills/triangulate
 ```
 
 ## Использование
@@ -50,7 +47,7 @@ cp -r triangulate ~/.claude/skills/
 Ищет через несколько источников одновременно:
 - Exa Web Search
 - WebSearch
-- Exa Code Context (для технических фактов)
+- Exa Web Fetch (чтение первоисточников по ссылке)
 
 ### 3. Оценка источников
 
